@@ -3,7 +3,7 @@
 Приложение-компаньон для читалки с прошивкой Folio: Kotlin, Jetpack Compose, Material 3.
 *Android companion app for the Folio firmware. Documentation is in Russian.*
 
-**[⬇ Скачать APK](https://github.com/guloff/folio-firmware/releases/download/android-1.1.3/FolioLink-1.1.3.apk)**
+**[⬇ Скачать APK](https://github.com/guloff/folio-firmware/releases/download/android-1.1.4/FolioLink-1.1.4.apk)**
 · [все версии](https://github.com/guloff/folio-firmware/releases?q=android) · для iPhone —
 [FolioLink в App Store](https://apps.apple.com/app/id6816375030)
 
@@ -25,8 +25,11 @@
    Android 17 молча блокирует связь с читалкой по Wi‑Fi.
 
 Новая версия ставится поверх старой, данные сохраняются. Проверить, что файл не подменён,
-можно по `FolioLink-<версия>.apk.sha256` в том же релизе. APK подписан ключом автора; если
-у вас стояла версия из Google Play, её сначала нужно удалить — подписи у них разные.
+можно по `FolioLink-<версия>.apk.sha256` в том же релизе. Начиная с 1.1 (4), APK — это универсальный
+APK из Google Play Console, подписанный тем же ключом, что и версия в Google Play (SHA-256 сертификата
+`38:04:3C:E3:9C:37:02:27:DA:C0:DC:D1:D1:D5:C9:1C:BA:A8:91:26:68:9A:E3:B9:7A:2A:97:07:96:8E:3B:E7`),
+поэтому версии с GitHub и из Google Play обновляют друг друга. Если у вас стоит 1.1 (3) с GitHub
+(другой ключ), удалите её один раз перед установкой.
 
 ## Сборка
 
@@ -37,6 +40,9 @@ cd android
 ./gradlew assembleDebug testDebugUnitTest lintDebug
 ./gradlew assembleRelease bundleRelease   # R8; подпись — из keystore.properties
 ```
+
+Релизы на GitHub собираются так: AAB подписывается ключом загрузки и загружается в Google Play, затем
+из Play Console (App bundle explorer → Downloads → Signed, universal APK) берётся APK с ключом Google Play.
 
 Без `keystore.properties` релиз собирается неподписанным. Чтобы подписать своим ключом,
 положите рядом `keystore.properties` с полями `storeFile`, `storePassword`, `keyAlias`,

@@ -22,7 +22,7 @@ companion app **FolioLink** for iPhone and Android. *Документация н
 | Телефон | Где взять |
 |---|---|
 | iPhone | **[FolioLink в App Store](https://apps.apple.com/app/id6816375030)** |
-| Android 8+ | **[⬇ FolioLink-1.1.3.apk](https://github.com/guloff/folio-firmware/releases/download/android-1.1.3/FolioLink-1.1.3.apk)** — [релиз](https://github.com/guloff/folio-firmware/releases/tag/android-1.1.3) с описанием и контрольной суммой |
+| Android 8+ | **[⬇ FolioLink-1.1.4.apk](https://github.com/guloff/folio-firmware/releases/download/android-1.1.4/FolioLink-1.1.4.apk)** — [релиз](https://github.com/guloff/folio-firmware/releases/tag/android-1.1.4) с описанием и контрольной суммой |
 
 APK ставится напрямую: откройте файл на телефоне и разрешите установку из этого источника.
 Исходный код Android-приложения и инструкция по сборке — в папке [`android/`](android/).
