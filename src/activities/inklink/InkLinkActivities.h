@@ -12,15 +12,15 @@
 
 class MappedInputManager;
 
-// Home-menu entry for the InkLink features: phone sync, reading statistics,
-// bookshelves, saved highlights and resetting phone pairing.
+// Folio menu: phone sync, reading statistics, bookshelves, saved highlights,
+// files, OPDS catalogs, file transfer, settings and resetting phone pairing.
 class InkLinkHubActivity final : public UiListActivity {
  public:
   InkLinkHubActivity(GfxRenderer& renderer, MappedInputManager& mappedInput);
   void onEnter() override;
 
  private:
-  static constexpr int ROW_COUNT = 8;
+  static constexpr int ROW_COUNT = 9;
   freeink::ui::ListItem rows[ROW_COUNT]{};
 
   int listCount() const override { return ROW_COUNT; }
